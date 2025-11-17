@@ -1,0 +1,3 @@
+My first Git hands-on activity.
+GitHub Username: Skyla Fonskea
+Date: 2025/11/17
